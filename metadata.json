@@ -1,0 +1,6 @@
+{
+  "name": "Consistency Tracker",
+  "description": "Offline-first habit consistency tracker with nested daily steps, monthly matrix table, and blue neon streak visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
