@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Electric Blue Neon Accent Utilities */
+.neon-cell-glow {
+  box-shadow: 0 0 12px rgba(14, 165, 233, 0.38), inset 0 0 6px rgba(125, 211, 252, 0.25);
+}
+
+.dark .neon-cell-glow {
+  box-shadow: 0 0 14px rgba(0, 210, 255, 0.42), inset 0 0 8px rgba(56, 189, 248, 0.28);
+}
+
+.neon-cta-glow {
+  box-shadow: 0 4px 16px rgba(14, 165, 233, 0.28);
+}
+
+.dark .neon-cta-glow {
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.36);
+}
+
+.neon-icon-drop {
+  filter: drop-shadow(0 0 6px rgba(14, 165, 233, 0.45));
+}
+
+.dark .neon-icon-drop {
+  filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.55));
+}
+
+/* Custom sleek scrollbar for month matrix table */
+.matrix-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.matrix-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.matrix-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+.dark .matrix-scroll::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.22);
+}
+
+.matrix-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(14, 165, 233, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
